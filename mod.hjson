@@ -1,0 +1,15 @@
+displayName: "Radial Tech Tree"
+
+name: "radial-tech-tree"
+
+author: "AshZenithX5"
+
+main: "radialtree.RadialTreeMod"
+
+description: "Круглое древо технологий в стиле v5/v6 без узлов ресурсов и уробороса."
+
+version: "0.1-alpha"
+
+minGameVersion: 146
+
+java: true
