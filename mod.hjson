@@ -10,6 +10,6 @@ description: "Круглое древо технологий в стиле v5/v6
 
 version: "0.1-alpha"
 
-minGameVersion: 146
+minGameVersion: 154
 
 java: true
